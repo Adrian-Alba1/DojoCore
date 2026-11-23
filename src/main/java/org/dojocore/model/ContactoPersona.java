@@ -10,7 +10,7 @@ public class ContactoPersona {
     private ContactoPersonaId id;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @MapsId("id_persona")
+    @MapsId("idPersona")
     @JoinColumn(name = "id_persona")
     private Persona persona;
 
