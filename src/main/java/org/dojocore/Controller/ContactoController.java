@@ -17,12 +17,12 @@ public class ContactoController {
         this.service = service;
     }
 
-    @GetMapping("/personas/{idPersonas}/contactos")
+    @GetMapping("/personas/{idPersona}/contactos")
     public List<ContactoDto> listar(@PathVariable Integer idPersona){
         return service.listar(idPersona);
     }
 
-    @PostMapping("/personas/{idPersonas}/contactos")
+    @PostMapping("/personas/{idPersona}/contactos")
     @ResponseStatus(HttpStatus.CREATED)
     public ContactoDto crear(@PathVariable Integer idPersona, @Valid @RequestBody ContactoDto dto){
         return service.crear(idPersona, dto);

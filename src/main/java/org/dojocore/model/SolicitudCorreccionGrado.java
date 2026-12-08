@@ -18,7 +18,7 @@ public class SolicitudCorreccionGrado {
     private Alumno alumno;
 
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
-    @JoinColumn(name = "id_grado_solicitud", nullable = false)
+    @JoinColumn(name = "id_grado_solicitado", nullable = false)
     private Grado gradoSolicitado;
 
     @Column(name = "fecha_solicitud", nullable = false)

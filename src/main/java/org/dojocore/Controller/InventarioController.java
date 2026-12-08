@@ -30,7 +30,7 @@ public class InventarioController {
         return service.obtener(idVariante);
     }
 
-    @GetMapping("/variantes{idVariante}/movimientos")
+    @GetMapping("/variantes/{idVariante}/movimientos")
     public List<MovimientoInventarioDto> movimientos(@PathVariable Integer idVariante){
         return service.movimientos(idVariante);
     }
